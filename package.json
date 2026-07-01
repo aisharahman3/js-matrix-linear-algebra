@@ -1,0 +1,23 @@
+{
+  "name": "matrix-linear-algebra",
+  "version": "0.6.2",
+  "author": "Amara Nwosu",
+  "description": "Dense matrix operations without dependencies: multiply, transpose, determinant, inverse, LU decomposition and linear solve via partial pivoting.",
+  "license": "Apache-2.0",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "main": "./src/index.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "matrix",
+    "linear-algebra",
+    "determinant",
+    "inverse",
+    "lu",
+    "solve"
+  ]
+}
